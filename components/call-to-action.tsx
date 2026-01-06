@@ -1,11 +1,11 @@
-"use client"
+"use client";
 
-import { useInView } from "@/hooks/use-in-view"
-import { Button } from "@/components/ui/button"
-import { Phone, Mail, MapPin } from "lucide-react"
+import { useInView } from "@/hooks/use-in-view";
+import { Button } from "@/components/ui/button";
+import { Phone, Mail, MapPin } from "lucide-react";
 
 export function CallToAction() {
-  const [ref, isInView] = useInView({ threshold: 0.2 })
+  const [ref, isInView] = useInView({ threshold: 0.2 });
 
   return (
     <section
@@ -24,14 +24,16 @@ export function CallToAction() {
         <div
           className={cn(
             "text-center mb-16 transition-all duration-1000 transform",
-            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10",
+            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           )}
         >
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 text-balance">
-            Ready to Find Your Perfect Vehicle?
+            Contact Us Today
           </h2>
           <p className="text-xl text-slate-300 max-w-2xl mx-auto mb-10 text-pretty leading-relaxed">
-            Visit our showroom today or contact our expert team to schedule a test drive
+            Please be advised that Elite motors is a frontend only landing page
+            created to showcase my React and Next.js skills and is in no way a
+            real car dealership.
           </p>
           <Button
             size="lg"
@@ -44,27 +46,27 @@ export function CallToAction() {
         <div
           className={cn(
             "grid grid-cols-1 md:grid-cols-3 gap-8 transition-all duration-1000 delay-200 transform",
-            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10",
+            isInView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           )}
         >
           {[
             {
               icon: Phone,
               title: "Call Us",
-              content: "+1 (555) 123-4567",
+              content: "+971 52 596 5823",
               subtext: "Mon-Sat, 9AM-7PM",
             },
             {
               icon: Mail,
               title: "Email Us",
-              content: "sales@elitemotors.com",
+              content: "alex.banaag1@gmail.com",
               subtext: "24/7 Response Time",
             },
             {
               icon: MapPin,
               title: "Visit Us",
-              content: "123 Luxury Drive",
-              subtext: "Downtown, CA 90210",
+              content: "Al Qusais, Dubai",
+              subtext: "UAE",
             },
           ].map((contact, index) => (
             <div
@@ -74,17 +76,21 @@ export function CallToAction() {
               <div className="w-14 h-14 rounded-full bg-automotive-red/10 flex items-center justify-center mx-auto mb-4">
                 <contact.icon className="w-7 h-7 text-automotive-red" />
               </div>
-              <h3 className="text-xl font-bold text-white mb-2">{contact.title}</h3>
-              <p className="text-automotive-accent font-semibold mb-1">{contact.content}</p>
+              <h3 className="text-xl font-bold text-white mb-2">
+                {contact.title}
+              </h3>
+              <p className="text-automotive-accent font-semibold mb-1">
+                {contact.content}
+              </p>
               <p className="text-slate-400 text-sm">{contact.subtext}</p>
             </div>
           ))}
         </div>
       </div>
     </section>
-  )
+  );
 }
 
 function cn(...classes: (string | boolean | undefined)[]) {
-  return classes.filter(Boolean).join(" ")
+  return classes.filter(Boolean).join(" ");
 }
