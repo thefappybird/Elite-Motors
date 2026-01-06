@@ -218,25 +218,10 @@ Contributions are welcome! Please follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
----
-
-## 🌟 Acknowledgments
-
-- Design inspiration from modern automotive websites
-- Built with [v0.dev](https://v0.dev) by Vercel
-- Icons by [Lucide](https://lucide.dev)
-- Components by [shadcn/ui](https://ui.shadcn.com)
-
----
-
 ## 📧 Contact
 
-**Elite Motors Team**
-
-- Website: [https://elite-motors.vercel.app](https://elite-motors.vercel.app)
-- Email: sales@elitemotors.com
-- Twitter: [@EliteMotors](https://twitter.com/EliteMotors)
-- GitHub: [@yourusername](https://github.com/yourusername)
+- Website: [https://elite-motors-smoky.vercel.app](https://elite-motors-smoky.vercel.app)
+- GitHub: [@thefappybird](https://github.com/thefappybird)
 
 ---
 
@@ -244,9 +229,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### ⭐ Star this repo if you found it helpful!
 
-Made with ❤️ by [Elite Motors Team](https://github.com/yourusername)
+Made with ❤️ by [Elite Motors Team](https://github.com/thefappybird)
 
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/elite-motors?style=social)](https://github.com/yourusername/elite-motors)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/elite-motors?style=social)](https://github.com/yourusername/elite-motors)
+[![GitHub stars](https://img.shields.io/github/stars/thefappybird/elite-motors?style=social)](https://github.com/thefappybird/elite-motors)
+[![GitHub forks](https://img.shields.io/github/forks/thefappybird/elite-motors?style=social)](https://github.com/thefappybird/elite-motors)
 
 </div>
